@@ -13,14 +13,19 @@ public class Detodo {
 		
 		int edad;
 		int años;
-		
+		String trabajo;
 		
 		System.out.println("ingresa tu edad actual");
 		edad = sc.nextInt();
+		sc.nextLine();
 		años = 2026 - edad;
 		System.out.println("Tu naciste en el año " + años);
 		
 		System.out.println("Felicidades vas por buen camino");
+		
+		System.out.println("Ingresa el lugar en el que trabajas");
+		trabajo = sc.nextLine();
+		System.out.println("Tu informacion es la siguiente: " + nombre + apellido + años + trabajo);
 		
 	}
 
