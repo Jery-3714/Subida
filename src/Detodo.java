@@ -20,6 +20,7 @@ public class Detodo {
 		años = 2026 - edad;
 		System.out.println("Tu naciste en el año " + años);
 		
+		System.out.println("Felicidades vas por buen camino");
 		
 	}
 
